@@ -1,0 +1,155 @@
+---
+const features = [
+  {
+    icon: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 12l2 2 4-4"/><path d="M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0z"/></svg>`,
+    title: "Validación de Estructura",
+    description: "Valida carpetas contra patrones definidos en structure.md. Asegura consistencia en todos tus proyectos ZUN."
+  },
+  {
+    icon: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4v5h.582m15.356 2A8.001 8.001 0 0 0 4.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 0 1-15.357-2m15.357 2H15"/></svg>`,
+    title: "Actualización Automática",
+    description: "Actualiza módulos ZUN (acc, pms, st) con un solo comando. Sincroniza archivos rápidamente."
+  },
+  {
+    icon: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>`,
+    title: "Información de Versión",
+    description: "Muestra versión de ejecutables Windows. Obtén detalles de archivos .exe para soporte técnico."
+  },
+  {
+    icon: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>`,
+    title: "Modo Interactivo",
+    description: "Autocompletado y comandos guiados. Navegación intuitiva con TAB y teclas de acceso rápido."
+  },
+  {
+    icon: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></svg>`,
+    title: "Clonación de Archivos",
+    description: "Copia archivos y directorios automáticamente. Gestiona destinos con flexibilidad."
+  },
+  {
+    icon: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18"/><path d="M8 7l4-4 4 4"/><path d="M8 17l4 4 4-4"/></svg>`,
+    title: "Backup SQL",
+    description: "Crea respaldos de bases de datos antes de actualizaciones. Protege tus datos con seguridad."
+  }
+];
+---
+
+<section class="features section" id="caracteristicas">
+  <div class="container">
+    <div class="section-header">
+      <span class="tag">Herramientas</span>
+      <h2 class="section-title">Todo lo que necesitas para automatizar</h2>
+      <p class="section-description">
+        Un conjunto completo de comandos diseñados para técnicos de soporte ZUN.
+        Cada funcionalidad optimizada para hacer tu trabajo más eficiente.
+      </p>
+    </div>
+
+    <div class="features-grid">
+      {features.map((feature, i) => (
+        <div class="feature-card card animate-fade-up" style={`animation-delay: ${i * 0.1}s`}>
+          <div class="feature-icon" set:html={feature.icon} />
+          <h3 class="feature-title">{feature.title}</h3>
+          <p class="feature-description">{feature.description}</p>
+        </div>
+      ))}
+    </div>
+  </div>
+</section>
+
+<style>
+  .features {
+    background: var(--color-surface);
+  }
+
+  .section-header {
+    text-align: center;
+    max-width: 640px;
+    margin: 0 auto 64px;
+  }
+
+  .section-header .tag {
+    margin-bottom: 16px;
+  }
+
+  .section-title {
+    font-size: clamp(2rem, 4vw, 2.75rem);
+    color: var(--color-text);
+    margin-bottom: 16px;
+  }
+
+  .section-description {
+    font-size: 1.1rem;
+    color: var(--color-text-muted);
+    line-height: 1.6;
+  }
+
+  .features-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 24px;
+  }
+
+  .feature-card {
+    position: relative;
+    overflow: hidden;
+  }
+
+  .feature-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 3px;
+    background: linear-gradient(90deg, var(--color-primary), var(--color-accent));
+    opacity: 0;
+    transition: opacity .3s;
+  }
+
+  .feature-card:hover::before {
+    opacity: 1;
+  }
+
+  .feature-icon {
+    width: 48px;
+    height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(46,125,50,.08);
+    border-radius: 12px;
+    color: var(--color-primary);
+    margin-bottom: 20px;
+    transition: all .3s;
+  }
+
+  .feature-icon :global(svg) {
+    width: 24px;
+    height: 24px;
+  }
+
+  .feature-card:hover .feature-icon {
+    background: var(--color-primary);
+    color: #fff;
+    transform: scale(1.1) rotate(-5deg);
+  }
+
+  .feature-title {
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: var(--color-text);
+    margin-bottom: 8px;
+  }
+
+  .feature-description {
+    font-size: 0.95rem;
+    color: var(--color-text-muted);
+    line-height: 1.6;
+  }
+
+  @media (max-width: 768px) {
+    .features-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>
