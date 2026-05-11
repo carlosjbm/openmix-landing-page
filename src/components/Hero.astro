@@ -1,4 +1,5 @@
 ---
+
 ---
 
 <section class="hero">
@@ -12,7 +13,7 @@
     <div class="hero-content">
       <div class="hero-badge animate-fade-up" style="animation-delay: .1s">
         <span class="badge-dot"></span>
-        <span class="mono">v1.0.0 — CLI Tool for Windows</span>
+        <span class="mono">v1.3.0 — CLI Tool for Windows</span>
       </div>
 
       <h1 class="hero-title animate-fade-up" style="animation-delay: .2s">
@@ -22,7 +23,8 @@
 
       <p class="hero-description animate-fade-up" style="animation-delay: .3s">
         Asistente de línea de comandos para automatizar procesos de soporte ZUN.
-        Valida estructuras, actualiza módulos y gestiona archivos con un solo comando.
+        Valida estructuras, actualiza módulos y gestiona archivos con un solo
+        comando.
       </p>
 
       <div class="hero-terminal animate-fade-up" style="animation-delay: .4s">
@@ -46,34 +48,107 @@
           </div>
           <div class="terminal-output-text">
             <div class="cmd-title">OpenMix CLI v1.0.0</div>
-            <div class="cmd-desc">Asistente CLI para automatizar procesos de soporte ZUN</div>
+            <div class="cmd-desc">
+              Asistente CLI para automatizar procesos de soporte ZUN
+            </div>
             <div class="cmd-commands">
-              <div class="cmd-c"><span class="cmd-name">openmix</span><span class="cmd-info">Modo interactivo</span></div>
-              <div class="cmd-c"><span class="cmd-name">openmix-validate</span><span class="cmd-info">Validar estructura</span></div>
-              <div class="cmd-c"><span class="cmd-name">openmix-act</span><span class="cmd-info">Actualizar módulo ZUN</span></div>
-              <div class="cmd-c"><span class="cmd-name">openmix-fix</span><span class="cmd-info">Crear carpetas faltantes</span></div>
-              <div class="cmd-c"><span class="cmd-name">openmix-versioninfo</span><span class="cmd-info">Ver versión de exe</span></div>
+              <div class="cmd-c">
+                <span class="cmd-name">openmix</span><span class="cmd-info"
+                  >Modo interactivo</span>
+              </div>
+              <div class="cmd-c">
+                <span class="cmd-name">openmix-validate</span><span
+                  class="cmd-info">Validar estructura</span>
+              </div>
+              <div class="cmd-c">
+                <span class="cmd-name">openmix-act</span><span class="cmd-info"
+                  >Actualizar módulo ZUN</span>
+              </div>
+              <div class="cmd-c">
+                <span class="cmd-name">openmix-fix</span><span class="cmd-info"
+                  >Crear carpetas faltantes</span>
+              </div>
+              <div class="cmd-c">
+                <span class="cmd-name">openmix-versioninfo</span><span
+                  class="cmd-info">Ver versión de exe</span>
+              </div>
             </div>
           </div>
         </div>
       </div>
 
       <div class="hero-actions animate-fade-up" style="animation-delay: .5s">
-        <a href="#instalacion" class="btn btn-primary">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
-            <polyline points="7,10 12,15 17,10"/>
-            <line x1="12" y1="15" x2="12" y2="3"/>
-          </svg>
-          Instalar Ahora
-        </a>
+        <button
+          class="copy-command"
+          id="copy-install"
+          data-command="npm install -g openmix-cli"
+        >
+          <span class="copy-label">
+            <svg
+              class="copy-icon"
+              width="18"
+              height="18"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+              <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"
+              ></path>
+            </svg>
+            <code class="mono">npm install -g openmix-cli</code>
+            <svg
+              class="copy-icon-copy"
+              width="16"
+              height="16"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+              <polyline points="7,10 12,15 17,10"></polyline>
+              <line x1="12" y1="15" x2="12" y2="3"></line>
+            </svg>
+          </span>
+          <span class="copy-feedback">
+            <svg
+              width="16"
+              height="16"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2.5"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <polyline points="20,6 9,17 4,12"></polyline>
+            </svg>
+            ¡Copiado!
+          </span>
+        </button>
         <a href="#documentacion" class="btn btn-secondary">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
-            <polyline points="14,2 14,8 20,8"/>
-            <line x1="16" y1="13" x2="8" y2="13"/>
-            <line x1="16" y1="17" x2="8" y2="17"/>
-            <polyline points="10,9 9,9 8,9"/>
+          <svg
+            width="18"
+            height="18"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"
+            ></path>
+            <polyline points="14,2 14,8 20,8"></polyline>
+            <line x1="16" y1="13" x2="8" y2="13"></line>
+            <line x1="16" y1="17" x2="8" y2="17"></line>
+            <polyline points="10,9 9,9 8,9"></polyline>
           </svg>
           Ver Documentación
         </a>
@@ -119,8 +194,8 @@
     position: absolute;
     inset: 0;
     background-image:
-      linear-gradient(rgba(46,125,50,.03) 1px, transparent 1px),
-      linear-gradient(90deg, rgba(46,125,50,.03) 1px, transparent 1px);
+      linear-gradient(rgba(46, 125, 50, 0.03) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(46, 125, 50, 0.03) 1px, transparent 1px);
     background-size: 60px 60px;
   }
 
@@ -128,7 +203,7 @@
     position: absolute;
     border-radius: 50%;
     filter: blur(100px);
-    opacity: .4;
+    opacity: 0.4;
   }
 
   .glow-1 {
@@ -137,7 +212,7 @@
     background: var(--color-primary);
     top: -200px;
     right: -200px;
-    opacity: .08;
+    opacity: 0.08;
   }
 
   .glow-2 {
@@ -146,7 +221,7 @@
     background: var(--color-accent);
     bottom: -100px;
     left: -100px;
-    opacity: .06;
+    opacity: 0.06;
   }
 
   .container {
@@ -166,8 +241,8 @@
     align-items: center;
     gap: 8px;
     padding: 8px 16px;
-    background: rgba(46,125,50,.08);
-    border: 1px solid rgba(46,125,50,.2);
+    background: rgba(46, 125, 50, 0.08);
+    border: 1px solid rgba(46, 125, 50, 0.2);
     border-radius: 24px;
     font-size: 0.8rem;
     color: var(--color-primary);
@@ -192,11 +267,11 @@
 
   .title-accent {
     display: block;
-    font-size: .55em;
+    font-size: 0.55em;
     font-weight: 400;
     color: var(--color-text-muted);
     margin-top: 8px;
-    letter-spacing: -.02em;
+    letter-spacing: -0.02em;
   }
 
   .hero-description {
@@ -208,11 +283,11 @@
   }
 
   .hero-terminal {
-    background: #0F1117;
+    background: #0f1117;
     border-radius: 16px;
     margin-bottom: 40px;
     overflow: hidden;
-    box-shadow: 0 20px 60px rgba(0,0,0,.2);
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.2);
   }
 
   .terminal-header {
@@ -221,7 +296,7 @@
     gap: 8px;
     padding: 16px 20px;
     background: #1a1a2e;
-    border-bottom: 1px solid rgba(255,255,255,.05);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
   }
 
   .terminal-dot {
@@ -229,14 +304,20 @@
     height: 12px;
     border-radius: 50%;
   }
-  .terminal-dot.red { background: #FF5F56; }
-  .terminal-dot.yellow { background: #FFBD2E; }
-  .terminal-dot.green { background: #27C93F; }
+  .terminal-dot.red {
+    background: #ff5f56;
+  }
+  .terminal-dot.yellow {
+    background: #ffbd2e;
+  }
+  .terminal-dot.green {
+    background: #27c93f;
+  }
 
   .terminal-title {
     margin-left: 12px;
     font-size: 0.75rem;
-    color: rgba(255,255,255,.4);
+    color: rgba(255, 255, 255, 0.4);
   }
 
   .terminal-body {
@@ -266,7 +347,7 @@
     align-items: center;
     gap: 8px;
     padding: 12px 16px;
-    background: rgba(46,125,50,.15);
+    background: rgba(46, 125, 50, 0.15);
     border-radius: 8px;
     margin-bottom: 24px;
     color: #4ade80;
@@ -274,7 +355,7 @@
   }
 
   .terminal-output-text {
-    border-top: 1px solid rgba(255,255,255,.05);
+    border-top: 1px solid rgba(255, 255, 255, 0.05);
     padding-top: 16px;
   }
 
@@ -285,7 +366,7 @@
   }
 
   .cmd-desc {
-    color: rgba(255,255,255,.5);
+    color: rgba(255, 255, 255, 0.5);
     font-size: 0.8rem;
     margin-bottom: 16px;
   }
@@ -301,11 +382,11 @@
     justify-content: space-between;
     padding: 6px 12px;
     border-radius: 6px;
-    transition: background .15s;
+    transition: background 0.15s;
   }
 
   .cmd-c:hover {
-    background: rgba(255,255,255,.05);
+    background: rgba(255, 255, 255, 0.05);
   }
 
   .cmd-name {
@@ -313,7 +394,7 @@
   }
 
   .cmd-info {
-    color: rgba(255,255,255,.4);
+    color: rgba(255, 255, 255, 0.4);
     font-size: 0.8rem;
   }
 
@@ -352,6 +433,86 @@
     background: var(--color-border);
   }
 
+  .copy-command {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    padding: 10px 20px;
+    background: var(--color-primary);
+    color: #fff;
+    border: 2px solid var(--color-primary);
+    border-radius: 10px;
+    cursor: pointer;
+    font-family: var(--font-display);
+    font-weight: 600;
+    font-size: 0.9rem;
+    transition: all var(--transition);
+    position: relative;
+    overflow: hidden;
+  }
+
+  .copy-command:hover {
+    background: var(--color-primary-dark);
+    border-color: var(--color-primary-dark);
+    transform: translateY(-2px);
+    box-shadow: 0 8px 24px rgba(46, 125, 50, 0.3);
+  }
+
+  .copy-label {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .copy-label code {
+    font-size: 0.85rem;
+  }
+
+  .copy-icon {
+    opacity: 0.7;
+    flex-shrink: 0;
+  }
+
+  .copy-icon-copy {
+    opacity: 0.7;
+    flex-shrink: 0;
+  }
+
+  .copy-feedback {
+    display: none;
+    align-items: center;
+    gap: 6px;
+    font-size: 0.85rem;
+  }
+
+  .copy-command.copied .copy-label {
+    display: none;
+  }
+
+  .copy-command.copied .copy-feedback {
+    display: flex;
+  }
+
+  .copy-command.copied {
+    background: #1b5e20;
+  }
+
+  @keyframes checkBounce {
+    0% {
+      transform: scale(0);
+    }
+    50% {
+      transform: scale(1.2);
+    }
+    100% {
+      transform: scale(1);
+    }
+  }
+
+  .copy-command.copied .copy-feedback svg {
+    animation: checkBounce 0.3s ease-out;
+  }
+
   @media (max-width: 768px) {
     .hero {
       padding: 100px 0 60px;
@@ -375,6 +536,11 @@
       justify-content: center;
     }
 
+    .copy-command {
+      width: 100%;
+      justify-content: center;
+    }
+
     .hero-stats {
       flex-wrap: wrap;
       gap: 24px;
@@ -385,3 +551,16 @@
     }
   }
 </style>
+
+<script>
+  const btn = document.getElementById("copy-install");
+  if (btn) {
+    btn.addEventListener("click", () => {
+      const cmd = btn.getAttribute("data-command") || "";
+      navigator.clipboard.writeText(cmd).then(() => {
+        btn.classList.add("copied");
+        setTimeout(() => btn.classList.remove("copied"), 2000);
+      });
+    });
+  }
+</script>
